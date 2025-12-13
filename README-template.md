@@ -20,8 +20,8 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Frontend Mentor]([https://your-solution-url.com](https://www.frontendmentor.io/solutions/page-with-only-html-and-css-with-an-interactive-component-nArmMpPhjz))
+- Live Site URL: [Git-Hub Pages]([https://your-live-site-url.com](https://drey-1.github.io/BlogCard/))
 
 ## My process
 
